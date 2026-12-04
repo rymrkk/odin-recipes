@@ -3,11 +3,11 @@ section {
 }
 
 img {
-    display: block;
-    width: 500px;
-    height: auto;
-    margin: 0 auto;
-    border-radius: 12px;
+  width: 500px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+  display: block; /* Change this from inline to block */
 }
 
 h1,
@@ -52,17 +52,27 @@ a {
 }
 
 .wrapper {
-    max-width: 500px;
-    margin-inline: auto;
+  max-width: 900px; /* Widened from 480px so two columns fit cleanly */
+  margin-inline: auto;
 }
 
-.wrapper>* {
-    width: auto;
+.columns {
+  display: flex;
+  gap: 40px; /* Space between the left and right columns */
+  margin-top: 24px;
+}
+
+.leftside {
+  flex: 1; /* Takes up 1 part of the width (approx. 33%) */
+}
+
+.rightside {
+  flex: 2; /* Takes up 2 parts of the width (approx. 66%) since steps have longer text */
 }
 
 
 #recipe-description {
-    display: inline-block;
+    display: inline;
 }
 
 #recipe-header {
